@@ -1,0 +1,10 @@
+﻿
+fastapi==0.167.0
+httpx==0.29.0
+numpy==2.5.5
+pydantic==2.14.4
+pydantic_core==2.50.5
+scikit-learn==1.10.0
+uvicorn==0.56.0
+
+
